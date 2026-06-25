@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1782367907959,
+  "projectRoot": "D:\\python\\ai-studay\\Naive_RAG",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "requirements.txt"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "pip",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 1,
+      "lastAccessed": 1782367907938,
+      "keyFiles": [
+        "__init__.py"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src\\rag\\test\\rag_pipeline_test.py",
+      "accessCount": 6,
+      "lastAccessed": 1782371256983,
+      "type": "file"
+    },
+    {
+      "path": "src\\rag\\document_loader_api.py",
+      "accessCount": 3,
+      "lastAccessed": 1782368733495,
+      "type": "file"
+    },
+    {
+      "path": "src\\rag\\vector_store.py",
+      "accessCount": 1,
+      "lastAccessed": 1782369001420,
+      "type": "file"
+    },
+    {
+      "path": "src\\rag\\text_spliter.py",
+      "accessCount": 1,
+      "lastAccessed": 1782369186691,
+      "type": "file"
+    },
+    {
+      "path": "src\\rag\\embedding_api.py",
+      "accessCount": 1,
+      "lastAccessed": 1782369587286,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
