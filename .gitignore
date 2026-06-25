@@ -32,3 +32,9 @@ Thumbs.db
 *.db
 *.sqlite3
 *.log
+
+# FAISS 索引产物（运行生成，可重建）
+*.pkl
+
+# OMC 本地状态
+.omc/
